@@ -1,0 +1,47 @@
+{
+  "name": "no_gripper_reward",
+  "argv": [
+    "train.py",
+    "--exp_name",
+    "no_gripper_reward",
+    "--device",
+    "cuda:0",
+    "--seed",
+    "1",
+    "--num_envs",
+    "4096",
+    "--max_iters",
+    "1001"
+  ],
+  "changes": {
+    "gripper_box": 0.0
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "memory_gib": 8.0,
+    "torch": "2.9.0+cu130",
+    "cuda": "13.0",
+    "python": "3.12.3",
+    "system": "Windows-10-10.0.19045-SP0",
+    "warp": "1.20.1",
+    "mujoco": "3.5.0",
+    "mjx": "3.5.0",
+    "playground": "0.1.0",
+    "rsl_rl": "6.1.0",
+    "jax": "0.6.2",
+    "jax_device": "TFRT_CPU_0",
+    "num_envs": 4096,
+    "simulation": "MuJoCo Warp (MJX) cuda:0",
+    "ppo": "cuda:0",
+    "reset_and_reference": "Playground JAX CPU"
+  },
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 0.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "run_seconds": 755.755,
+  "checkpoint": "model_1000.pt",
+  "sha256": "9aea6b56b3cee755f611e4a43e8aabef438fe7d40037b4d16d96efd304ce460a"
+}

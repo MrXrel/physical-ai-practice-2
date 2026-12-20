@@ -1,0 +1,6 @@
+.cache/
+__pycache__/
+.venv/
+gpu_runs/repeat*/
+*.tmp
+*.log
